@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Run one frozen-manifest DirectFisheye-GS sparse-view experiment.
 # Usage: bash run_selection_study.sh <scene> <selector> <12|24|48|96> <gpu-id> [seed]
-# Example: bash run_selection_study.sh chairs pca_angle 24 0 0
+# Example: bash run_selection_study.sh globe random 24 0 1
 set -euo pipefail
 
 scene="$1"
@@ -13,11 +13,14 @@ root="/net/travail/sacosta/trdp-fisheyeGS"
 run_id="${scene}_${selector}_${budget}views_cvo_recip_seed${seed}_v1"
 input="${root}/data/selected/${scene}"
 manifest="${root}/manifests/selection-study/${scene}/${scene}_${selector}_${budget}_v1.json"
+if [[ "$selector" == "random" ]]; then
+  manifest="${root}/manifests/selection-study/${scene}/${scene}_random_${budget}_selector_seed${seed}_v1.json"
+fi
 output="${root}/results/selection-study/${run_id}"
 log="${root}/logs/selection-study/${run_id}.log"
 
 case "$scene" in flowers|chairs|globe) ;; *) echo "Unknown scene: $scene" >&2; exit 2 ;; esac
-case "$selector" in pca_angle|angular_fps|coverage) ;; *) echo "Unknown selector: $selector" >&2; exit 2 ;; esac
+case "$selector" in pca_angle|angular_fps|coverage|random) ;; *) echo "Unknown selector: $selector" >&2; exit 2 ;; esac
 case "$budget" in 12|24|48|96) ;; *) echo "Budget must be 12, 24, 48, or 96" >&2; exit 2 ;; esac
 case "$seed" in *[!0-9]*|'') echo "Seed must be a non-negative integer" >&2; exit 2 ;; esac
 
