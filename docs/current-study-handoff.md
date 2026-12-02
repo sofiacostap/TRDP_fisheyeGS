@@ -8,9 +8,10 @@ study to Chairs or Flowers yet.
 
 The study contains 29 conditions: one completed full-view reference and 28
 fixed-subset selection conditions. Four Uniform PCA conditions and the
-full-view reference are already complete. At most 24 additional runs remain,
-subject to checking whether earlier FPS and static COVER-inspired runs match
-this protocol and can be reused.
+full-view reference are already complete. The 12- and 24-view FPS and static
+COVER-inspired runs have been verified against the frozen test split and are
+reusable. The remaining non-FVS work is therefore 12 Random runs plus the
+48/96 FPS and static COVER-inspired conditions.
 
 ## Main research question
 
@@ -54,12 +55,12 @@ numerical reproduction of published active COVER.
 | Selection method | 12 | 24 | 48 | 96 | Runs |
 |---|---:|---:|---:|---:|---:|
 | Uniform PCA | complete | complete | complete | complete | 4 |
-| Random, selector seed 0 | pending | pending | pending | pending | 4 |
-| Random, selector seed 1 | pending | pending | pending | pending | 4 |
-| Random, selector seed 2 | pending | pending | pending | pending | 4 |
-| 3D angular FPS | audit or run | audit or run | audit or run | audit or run | 4 |
+| Random, selector seed 0 | ready | ready | ready | ready | 4 |
+| Random, selector seed 1 | ready | ready | ready | ready | 4 |
+| Random, selector seed 2 | ready | ready | ready | ready | 4 |
+| 3D angular FPS | verified | verified | pending | pending | 4 |
 | FVS | pending | pending | pending | pending | 4 |
-| Static COVER-inspired | audit or run | audit or run | audit or run | audit or run | 4 |
+| Static COVER-inspired | verified | verified | pending | pending | 4 |
 | **Fixed-subset total** | **7** | **7** | **7** | **7** | **28** |
 
 The completed full-view reference uses 189 training images, giving 29 total
@@ -102,20 +103,22 @@ spatial error maps.
 
 ## Execution order
 
-1. Audit prior Uniform PCA, FPS, and static COVER-inspired runs for exact
-   compatibility with this protocol.
-2. Generate and run all 12 Random manifests.
-3. Complete any missing 3D angular-FPS runs.
-4. Freeze and run four FVS manifests.
-5. Complete any missing static COVER-inspired runs.
+1. Generate and run all 12 Random manifests (selector seeds 0, 1, and 2;
+   model training seed 0 for all three).
+2. Complete the missing 48/96 3D-angular-FPS runs.
+3. Complete the missing 48/96 static COVER-inspired runs.
+4. Freeze and run four FVS manifests once the FVS pipeline is available.
 6. Analyse Globe before deciding whether to extend to Chairs or Flowers.
 
 ## Repository status
 
 Already available in this repository are the shared CREMI environment notes,
 frozen Globe test-split context, prior Uniform PCA results, and earlier pilot
-materials. Random and FVS manifest/launcher support must be checked or
-implemented before claiming that those Globe runs exist.
+materials. `scripts/create_random_selection_manifest.py` creates the 12
+Random manifests from a same-budget frozen template; the selector seed changes
+only the image subset. `scripts/run_selection_study.sh` accepts `random` and
+keeps the model training seed independent. FVS support is intentionally not
+implemented until its pipeline is supplied and reviewed.
 
 Older PCA-first handoff documents are retained as historical project context.
 This file is the source of truth for the active work.
