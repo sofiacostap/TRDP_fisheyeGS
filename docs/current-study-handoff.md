@@ -1,116 +1,126 @@
-# Current study handoff
+# Current Globe experiment handoff
 
-## Purpose
+## Scope
 
-This document is the current source of truth for the final TRDP experiment
-phase. It supersedes earlier plans that made PCA-angle the primary baseline or
-treated the static selector as published COVER.
+This is the active experiment plan. Work exclusively on the Globe scene until
+the complete Globe analysis is reviewed. Do not extend the final selection
+study to Chairs or Flowers yet.
 
-The study asks whether view-selection principles with perspective-camera
-evidence remain useful for native-fisheye DirectFisheye-GS.
+The study contains 29 conditions: one completed full-view reference and 28
+fixed-subset selection conditions. Four Uniform PCA conditions and the
+full-view reference are already complete. At most 24 additional runs remain,
+subject to checking whether earlier FPS and static COVER-inspired runs match
+this protocol and can be reused.
 
-## Final question
+## Main research question
 
-At matched training-view budgets, do 3D angular FPS, NeRF Director FVS, and a
-static COVER-inspired selector improve held-out native-fisheye reconstruction
-over Random Selection? Where a perspective-camera paper reports the same
-method family against Random, is the direction and practical scale of the
-fisheye effect consistent with that evidence?
+How do training-view availability and selection strategies influence native
+fisheye Gaussian Splatting reconstruction, and to what extent do selection
+principles developed for perspective imaging remain effective?
 
-## Methods
+## Research questions
 
-| Role | Method | Comparison | Literature link |
-|---|---|---|---|
-| Shared baseline | Random Selection | Three independently sampled manifests per scene and budget | Used by both NeRF Director and COVER |
-| Spatial control | 3D angular FPS | FPS minus mean Random | Closest counterpart: spatial-only FVS ablation in NeRF Director |
-| Published method | NeRF Director FVS | FVS minus mean Random | Direct fixed-subset method transfer |
-| Project adaptation | Static COVER-inspired visibility-and-direction selector | Static selector minus mean Random | Coverage-principle transfer, not a direct COVER reproduction |
+### RQ1 Sensitivity to view scarcity
 
-PCA-angle remains a completed preliminary control. Keep its results and
-manifests in the repository, but do not make it the primary final comparison.
+How does reducing the number of training views affect native-fisheye
+reconstruction quality?
 
-## What is fixed for every direct comparison
+Compare the completed full-view reference with Uniform PCA selection at 12,
+24, 48, and 96 training views.
 
-- scene: Flowers, Chairs, or Globe;
-- training-view budget: 12, 24, 48, or 96;
-- frozen full-scene COLMAP reconstruction and candidate-image ordering;
-- permanent held-out test images and evaluation code;
-- native fisheye inputs, DirectFisheye-GS, 30,000 iterations, batch size 2,
-  reciprocal CVO preset, resolution behaviour, and training seed;
-- output and metrics collection.
+### RQ2 Effect of spatial distribution
 
-Only the selected training-image manifest changes.
+At a fixed training-view budget, does deliberately increasing spatial diversity
+improve reconstruction compared with Random Selection?
 
-## Primary matrix
+The primary fixed-budget comparison is 24 views: Random versus Uniform PCA
+versus 3D angular FPS. The same methods are also run at 12, 48, and 96 views
+to show whether the spatial-distribution effect changes with scarcity.
 
-For each scene and budget, run:
+### RQ3 Transferability of scene-aware selection
 
-1. Random Selection manifest 0;
-2. Random Selection manifest 1;
-3. Random Selection manifest 2;
-4. 3D angular FPS manifest;
-5. NeRF Director FVS manifest;
-6. static COVER-inspired selector manifest.
+Do scene-aware view-selection principles developed for perspective imaging
+improve native-fisheye reconstruction, and are their benefits consistent with
+those reported for perspective cameras?
 
-This is 3 scenes x 4 budgets x 6 manifests = 72 primary runs. The three
-Random manifests measure selection variability. They are not training-seed
-repeats. After the primary screen, repeat central claims with a new training
-seed while preserving the selected-image manifests.
+Compare FVS and static COVER-inspired selection with Random Selection; use
+Uniform PCA and 3D angular FPS as spatial-only references. For FVS, compare its
+effect over Random with NeRF Director's perspective-camera evidence. For the
+static selector, compare the transfer of COVER's coverage principle, not a
+numerical reproduction of published active COVER.
 
-## Evaluation
+## Globe experiment matrix
 
-For every run, render every frozen held-out test camera and compute mean PSNR,
-SSIM, and LPIPS over the full test set. For a scene and budget, report:
+| Selection method | 12 | 24 | 48 | 96 | Runs |
+|---|---:|---:|---:|---:|---:|
+| Uniform PCA | complete | complete | complete | complete | 4 |
+| Random, selector seed 0 | pending | pending | pending | pending | 4 |
+| Random, selector seed 1 | pending | pending | pending | pending | 4 |
+| Random, selector seed 2 | pending | pending | pending | pending | 4 |
+| 3D angular FPS | audit or run | audit or run | audit or run | audit or run | 4 |
+| FVS | pending | pending | pending | pending | 4 |
+| Static COVER-inspired | audit or run | audit or run | audit or run | audit or run | 4 |
+| **Fixed-subset total** | **7** | **7** | **7** | **7** | **28** |
 
-- Random mean and standard deviation;
-- FPS minus mean Random;
-- FVS minus mean Random;
-- static COVER-inspired selector minus mean Random;
-- per-test-view metrics, matched renders, and error maps as diagnostics.
+The completed full-view reference uses 189 training images, giving 29 total
+conditions in the Globe study.
 
-Use dB differences for PSNR and absolute signed differences for SSIM and LPIPS.
-Do not average raw PSNR across papers or subtract perspective-paper PSNR from
-fisheye PSNR.
+## Controlled configuration
 
-## Perspective literature comparison
+| Parameter | Setting |
+|---|---|
+| Scene | Globe only |
+| Candidate training images | 189 |
+| Held-out test images | 27 |
+| Reconstruction backbone | DirectFisheye-GS with native fisheye inputs |
+| COLMAP reconstruction | Same frozen full-scene reconstruction |
+| Iterations | 30,000 |
+| Batch size | 2 |
+| CVO | Reciprocal preset |
+| Training seed | Fixed at 0 for the primary matrix |
+| Evaluation | PSNR, SSIM, LPIPS on every held-out test camera |
 
-FVS has a direct perspective-camera Random baseline in NeRF Director. The
-fisheye report should place its FVS-minus-Random effect next to the paper's
-reported FVS-minus-Random effect, with camera model, dataset, budget, backbone,
-and test protocol stated.
+The only primary experimental variables are training-view count and selected
+training-image manifest. The three Random selector seeds vary image selection,
+not model initialization.
 
-3D angular FPS is a spatial-only fisheye analogue of NeRF Director's
-camera-distance-only farthest-view ablations. It is a closer literature link
-than PCA-angle, but not an exact implementation of the published FVS metric.
+## Analysis
 
-The static selector is inspired by COVER's coverage principle. Published COVER
-is an active sequential method, whereas this project selector chooses a full
-fixed subset before training. The comparison therefore asks whether the
-coverage principle remains useful after this static fisheye adaptation; it does
-not claim to reproduce COVER numerically.
+For each budget, compute the mean and standard deviation over the three Random
+runs. Report the absolute difference relative to mean Random for Uniform PCA,
+3D angular FPS, FVS, and static COVER-inspired selection.
 
-## Current repository state
+- Use dB differences for PSNR.
+- Use signed absolute differences for SSIM and LPIPS.
+- Do not pool raw PSNR across Globe and perspective-camera papers.
+- Report perspective-paper method-versus-Random results beside the Globe
+  effect, with dataset, camera model, budget, backbone, and test protocol.
 
-Already present:
+Main deliverables are metrics versus view count, improvement-over-Random plots
+with Random error bars, selected-view layouts, matched held-out renders, and
+spatial error maps.
 
-- full-view and sparse-view pilot results for Globe and Chairs;
-- Flowers reference package and previous PCA, angular-FPS, and static-selector
-  manifests/results;
-- frozen scene/test-split documentation and CREMI environment instructions;
-- the earlier report drafts and the current final-report outline.
+## Execution order
 
-Still to implement or freeze before GPU runs:
+1. Audit prior Uniform PCA, FPS, and static COVER-inspired runs for exact
+   compatibility with this protocol.
+2. Generate and run all 12 Random manifests.
+3. Complete any missing 3D angular-FPS runs.
+4. Freeze and run four FVS manifests.
+5. Complete any missing static COVER-inspired runs.
+6. Analyse Globe before deciding whether to extend to Chairs or Flowers.
 
-- reproducible Random manifest generator with selector seeds;
-- FVS manifest generator following the frozen native-fisheye COLMAP tracks;
-- final common launcher accepting `random`, `angular_fps`, `fvs`, and
-  `static_cover` selectors;
-- selector configuration files, deterministic tie-breaking, and run metadata.
+## Repository status
 
-Do not claim that FVS or Random runs have already been completed unless their
-manifests, logs, and metrics are committed.
+Already available in this repository are the shared CREMI environment notes,
+frozen Globe test-split context, prior Uniform PCA results, and earlier pilot
+materials. Random and FVS manifest/launcher support must be checked or
+implemented before claiming that those Globe runs exist.
 
-## References
+Older PCA-first handoff documents are retained as historical project context.
+This file is the source of truth for the active work.
+
+## Key references
 
 - Xiao et al. 2024. NeRF Director: Revisiting View Selection in Neural Volume
   Rendering. CVPR. https://openaccess.thecvf.com/content/CVPR2024/papers/Xiao_NeRF_Director_Revisiting_View_Selection_in_Neural_Volume_Rendering_CVPR_2024_paper.pdf

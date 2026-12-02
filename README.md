@@ -10,18 +10,16 @@ The experiment protocol is retained in `docs/DirectFisheyeGS_Experimental_Protoc
 
 ## Current selection study
 
-The final experiment phase compares three methods with perspective-camera
-evidence against a shared Random Selection baseline: 3D angular FPS, NeRF
-Director FVS, and a static COVER-inspired visibility-and-direction selector.
+The active experiment phase is a **Globe-only** study. It compares Uniform
+PCA, 3D angular FPS, NeRF Director FVS, and a static COVER-inspired
+visibility-and-direction selector against a shared Random Selection baseline.
 Every direct comparison uses the same native-fisheye DirectFisheye-GS protocol
-and differs only in the selected training-image manifest. The primary budgets
-are 12, 24, 48, and 96 views across Flowers, Chairs, and Globe.
+and differs only in the selected training-image manifest. The budgets are 12,
+24, 48, and 96 views, plus the completed 189-view full-reference condition.
 
 Read [`docs/current-study-handoff.md`](docs/current-study-handoff.md) first.
-It defines the 72-run primary matrix, the perspective-to-fisheye comparison
+It defines the 29-condition Globe matrix, the perspective-to-fisheye comparison
 logic, what has already been completed, and what still needs implementation.
-PCA-angle remains a documented preliminary control, not the primary final
-baseline.
 
 ## Project principles
 
