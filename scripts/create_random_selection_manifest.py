@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-\"\"\"Create a reproducible random sparse-view manifest from a frozen template.
+"""Create a reproducible random sparse-view manifest from a frozen template.
 
 The template supplies the frozen full-scene COLMAP provenance, candidate pool,
 and held-out test images.  Only ``train_images`` and selection metadata change.
-\"\"\"
+"""
 
 import argparse
 import hashlib
