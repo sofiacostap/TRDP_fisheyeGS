@@ -8,15 +8,20 @@ The strict full-view baselines and the first sparse-view count study are complet
 
 The experiment protocol is retained in `docs/DirectFisheyeGS_Experimental_Protocol.docx`.
 
-## Current shared-study handoff
+## Current selection study
 
-The next phase is a coordinated selection study: at a fixed image budget, we
-compare a PCA-angle pose baseline, 3D angular FPS, and a static
-visibility-and-direction selector.  The full protocol and partner tasks are
-in [`docs/partner-handoff.md`](docs/partner-handoff.md).  The first budget is
-24 images; 12 images is the follow-up.  The shared baseline is the existing
-PCA-plane uniform-camera-angle selector, not the superseded fixed-world-XY
-prototype.
+The final experiment phase compares three methods with perspective-camera
+evidence against a shared Random Selection baseline: 3D angular FPS, NeRF
+Director FVS, and a static COVER-inspired visibility-and-direction selector.
+Every direct comparison uses the same native-fisheye DirectFisheye-GS protocol
+and differs only in the selected training-image manifest. The primary budgets
+are 12, 24, 48, and 96 views across Flowers, Chairs, and Globe.
+
+Read [`docs/current-study-handoff.md`](docs/current-study-handoff.md) first.
+It defines the 72-run primary matrix, the perspective-to-fisheye comparison
+logic, what has already been completed, and what still needs implementation.
+PCA-angle remains a documented preliminary control, not the primary final
+baseline.
 
 ## Project principles
 

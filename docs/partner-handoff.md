@@ -1,4 +1,10 @@
-# Partner handoff: coordinated sparse-view selection study
+# Archived handoff: coordinated sparse-view selection study
+
+> Superseded for the final experiment phase. Read
+> [`current-study-handoff.md`](current-study-handoff.md) for the active plan:
+> Random Selection, 3D angular FPS, FVS, and the static COVER-inspired
+> selector. This document is retained only to preserve the earlier PCA-angle
+> coordination and its completed pilot context.
 
 ## Purpose
 

@@ -1,4 +1,10 @@
-# Native fisheye sparse-view selection study
+# Archived selection study plan
+
+> Superseded for the final experiment phase. Read
+> [`current-study-handoff.md`](current-study-handoff.md) for the active
+> Random-versus-FPS, FVS, and static COVER-inspired comparison. This document
+> records the earlier PCA-angle study design and remains useful as pilot
+> context.
 
 ## 1. Research goal
 
