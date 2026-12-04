@@ -49,15 +49,24 @@ One full-view reference plus 28 fixed-subset conditions = **29 total runs**.
    COLMAP scene-point observation/visibility and viewing-direction coverage.
    It is not published sequential active COVER.
 
-## Completion ledger (last verified 2026-12-02)
+## Completion ledger (last verified 2026-12-04)
+
+**25/29 Globe conditions artifact-verified** as of 2026-12-04. Four FVS conditions remain. See [December 4 verification](results/globe-verification-2026-12-04.md) for all Random results and protocol evidence. The table below records the prior audit.
+
+| Globe condition | PSNR (dB) | SSIM | LPIPS |
+|---|---:|---:|---:|
+| 3D angular FPS, 96 views | 23.2387 | 0.7750 | 0.2630 |
+| Static COVER-inspired, 48 views | 22.6277 | 0.7503 | 0.2711 |
+
+Seed provenance is indirect. The historical launcher at commit `7297d78` used the same variable for the `_seed0_v1` run name and the trainer's `--seed` argument. Neither log includes the exact invocation, and neither saved `cfg_args` records the seed.
 
 | Condition family | 12 | 24 | 48 | 96 | Status |
 |---|---|---|---|---|---|
-| Full-view reference | — | — | — | — | complete |
+| Full-view reference | - | - | - | - | complete |
 | Uniform PCA-angle | complete | complete | complete | complete | verified metrics available |
-| Random (all seeds) | manifests ready | manifests ready | manifests ready | manifests ready | GPU runs pending |
-| 3D angular FPS | verified | verified | pending | started on 2026-12-02 | 48 must be re-launched; 96 was active when last checked |
-| Static COVER-inspired | verified | verified | started on 2026-12-02 | pending | 48 was active when last checked |
+| Random (all seeds) | verified | verified | verified | verified | three seeds per budget |
+| 3D angular FPS | verified | verified | verified | verified | all budgets verified |
+| Static COVER-inspired | verified | verified | verified | verified | all budgets verified |
 | FVS | pending | pending | pending | pending | blocked on pipeline review |
 
 “Started” is not “complete”: do not report a metric until final output,

@@ -7,11 +7,16 @@ the complete Globe analysis is reviewed. Do not extend the final selection
 study to Chairs or Flowers yet.
 
 The study contains 29 conditions: one completed full-view reference and 28
-fixed-subset selection conditions. Four Uniform PCA conditions and the
-full-view reference are already complete. The 12- and 24-view FPS and static
-COVER-inspired runs have been verified against the frozen test split and are
-reusable. The remaining non-FVS work is therefore 12 Random runs plus the
-48/96 FPS and static COVER-inspired conditions.
+fixed-subset selection conditions. Verified conditions comprise the full-view reference, four Uniform PCA runs, four FPS runs, four Static COVER-inspired runs and twelve Random runs.
+
+**25/29 Globe conditions artifact-verified** as of 2026-12-04. Four FVS conditions remain. See [December 4 verification](../results/globe-verification-2026-12-04.md) for all Random results and protocol evidence. The table below records the prior audit.
+
+| Globe condition | PSNR (dB) | SSIM | LPIPS |
+|---|---:|---:|---:|
+| 3D angular FPS, 96 views | 23.2387 | 0.7750 | 0.2630 |
+| Static COVER-inspired, 48 views | 22.6277 | 0.7503 | 0.2711 |
+
+Seed provenance is indirect. The historical launcher at commit `7297d78` used the same variable for the `_seed0_v1` run name and the trainer's `--seed` argument. Neither log includes the exact invocation, and neither saved `cfg_args` records the seed.
 
 ## Main research question
 
@@ -55,12 +60,12 @@ numerical reproduction of published active COVER.
 | Selection method | 12 | 24 | 48 | 96 | Runs |
 |---|---:|---:|---:|---:|---:|
 | Uniform PCA | complete | complete | complete | complete | 4 |
-| Random, selector seed 0 | ready | ready | ready | ready | 4 |
-| Random, selector seed 1 | ready | ready | ready | ready | 4 |
-| Random, selector seed 2 | ready | ready | ready | ready | 4 |
-| 3D angular FPS | verified | verified | pending | pending | 4 |
+| Random, selector seed 0 | verified | verified | verified | verified | 4 |
+| Random, selector seed 1 | verified | verified | verified | verified | 4 |
+| Random, selector seed 2 | verified | verified | verified | verified | 4 |
+| 3D angular FPS | verified | verified | verified | verified | 4 |
 | FVS | pending | pending | pending | pending | 4 |
-| Static COVER-inspired | verified | verified | pending | pending | 4 |
+| Static COVER-inspired | verified | verified | verified | verified | 4 |
 | **Fixed-subset total** | **7** | **7** | **7** | **7** | **28** |
 
 The completed full-view reference uses 189 training images, giving 29 total
@@ -103,12 +108,8 @@ spatial error maps.
 
 ## Execution order
 
-1. Generate and run all 12 Random manifests (selector seeds 0, 1, and 2;
-   model training seed 0 for all three).
-2. Complete the missing 48/96 3D-angular-FPS runs.
-3. Complete the missing 48/96 static COVER-inspired runs.
-4. Freeze and run four FVS manifests once the FVS pipeline is available.
-6. Analyse Globe before deciding whether to extend to Chairs or Flowers.
+1. Review and preflight FVS and freeze four Globe manifests.
+2. Analyse the complete Globe matrix before considering other scenes.
 
 ## Repository status
 

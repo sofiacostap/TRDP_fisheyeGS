@@ -24,16 +24,20 @@ Globe-first selection-study matrix. The current repository branch is `main`.
 on these fixed splits. This calibrates scarcity; it does not establish that a
 selection method is superior.
 
-## Last execution audit (2026-12-02)
+## Execution audit through 2026-12-04
+
+**25/29 Globe conditions artifact-verified** as of 2026-12-04. Four FVS conditions remain. See [December 4 verification](results/globe-verification-2026-12-04.md) for all Random results and protocol evidence. The table below records the prior audit.
+
+| Globe condition | PSNR (dB) | SSIM | LPIPS |
+|---|---:|---:|---:|
+| 3D angular FPS, 96 views | 23.2387 | 0.7750 | 0.2630 |
+| Static COVER-inspired, 48 views | 22.6277 | 0.7503 | 0.2711 |
+
+Seed provenance is indirect. The historical launcher at commit `7297d78` used the same variable for the `_seed0_v1` run name and the trainer's `--seed` argument. Neither log includes the exact invocation, and neither saved `cfg_args` records the seed.
 
 - Globe FPS 12/24 and Static COVER-inspired 12/24 were verified as compatible
   with the frozen test split and can be reused.
-- Globe Static COVER-inspired 48 and Globe FPS 96 were actively training on
-  `xeonphi` when last checked. Their final results were **not verified**.
-- A Globe FPS 48 launch on `albans` exited before training. Its empty output,
-  configuration stub, and zero-byte log were removed. It remains pending.
-- Twelve validated Globe Random manifests exist in shared storage; their
-  training runs are pending.
+- FPS 48, Static COVER-inspired 96 and all twelve Random runs passed artifact verification.
 - FVS runs are intentionally pending.
 
 ## Key paths and scripts
@@ -58,7 +62,7 @@ Recent relevant commits on `main`: `9bc93cf` (execution status), `b7763a3`
 ## Known technical constraints
 
 - `/net/travail` storage is quota-limited. Selection-study outputs were about
-  9.5 GB at the last audit; completed runs commonly occupy roughly 0.7–1.1 GB.
+  9.5 GB at the last audit; completed runs commonly occupy roughly 0.7-1.1 GB.
   Check quota and output size before queueing many runs.
 - GPU host availability is unstable. `xeonphi` was healthy; `albans` failed
   this training launch; other hosts may be unreachable or busy.
@@ -69,14 +73,8 @@ Recent relevant commits on `main`: `9bc93cf` (execution status), `b7763a3`
 
 ## Immediate next steps
 
-1. Recheck the two last-started xeonphi runs; validate final outputs if done.
-2. Run/re-run FPS 48 and Static COVER-inspired 96 on a healthy compatible GPU.
-3. Run the twelve Random manifests, respecting quota; compute mean/std by
-   selector seed at each budget.
-4. Integrate and preflight the FVS pipeline; freeze FVS manifests before GPU
-   use.
-5. Analyse the complete Globe matrix before deciding on Chairs/Flowers final
-   extensions.
+1. Review and preflight FVS and freeze four Globe manifests.
+2. Analyse the complete Globe matrix before considering other scenes.
 
 ## Responsibilities
 

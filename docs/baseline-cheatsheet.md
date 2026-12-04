@@ -1,8 +1,8 @@
-# DirectFisheye-GS baseline: meeting cheat sheet
+# DirectFisheye-GS baseline: cheat sheet
 
 ## One-sentence summary
 
-I reproduced the full-view DirectFisheye-GS baseline on the native-fisheye FisheyeNeRF **Chairs** and **Globe** scenes, producing held-out test renders and metrics before beginning any sparse-view experiments.
+Reproduced the full-view DirectFisheye-GS baseline on the native-fisheye FisheyeNeRF **Chairs** and **Globe** scenes, producing held-out test renders and metrics before beginning any sparse-view experiments.
 
 ## Where the work ran
 

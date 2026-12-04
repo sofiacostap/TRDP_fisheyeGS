@@ -1,0 +1,674 @@
+[
+  {
+    "step": 1,
+    "index": 149,
+    "nearest_selected_angle_at_addition": null,
+    "max_remaining_nearest_angle": 95.47613977481409,
+    "image": "56.jpg"
+  },
+  {
+    "step": 2,
+    "index": 190,
+    "nearest_selected_angle_at_addition": 95.47613977481409,
+    "max_remaining_nearest_angle": 50.105107977030066,
+    "image": "99.jpg"
+  },
+  {
+    "step": 3,
+    "index": 55,
+    "nearest_selected_angle_at_addition": 50.105107977030066,
+    "max_remaining_nearest_angle": 26.09171420715743,
+    "image": "156.jpg"
+  },
+  {
+    "step": 4,
+    "index": 21,
+    "nearest_selected_angle_at_addition": 26.09171420715743,
+    "max_remaining_nearest_angle": 25.08133699032177,
+    "image": "121.jpg"
+  },
+  {
+    "step": 5,
+    "index": 72,
+    "nearest_selected_angle_at_addition": 25.08133699032177,
+    "max_remaining_nearest_angle": 20.073221778953542,
+    "image": "174.jpg"
+  },
+  {
+    "step": 6,
+    "index": 175,
+    "nearest_selected_angle_at_addition": 20.073221778953542,
+    "max_remaining_nearest_angle": 16.91312056438362,
+    "image": "83.jpg"
+  },
+  {
+    "step": 7,
+    "index": 76,
+    "nearest_selected_angle_at_addition": 16.91312056438362,
+    "max_remaining_nearest_angle": 14.041941539139806,
+    "image": "178.jpg"
+  },
+  {
+    "step": 8,
+    "index": 102,
+    "nearest_selected_angle_at_addition": 14.041941539139806,
+    "max_remaining_nearest_angle": 13.980939228193858,
+    "image": "204.jpg"
+  },
+  {
+    "step": 9,
+    "index": 179,
+    "nearest_selected_angle_at_addition": 13.980939228193858,
+    "max_remaining_nearest_angle": 13.593506884536975,
+    "image": "87.jpg"
+  },
+  {
+    "step": 10,
+    "index": 25,
+    "nearest_selected_angle_at_addition": 13.593506884536975,
+    "max_remaining_nearest_angle": 12.594400129967006,
+    "image": "125.jpg"
+  },
+  {
+    "step": 11,
+    "index": 67,
+    "nearest_selected_angle_at_addition": 12.594400129967006,
+    "max_remaining_nearest_angle": 12.354581116821894,
+    "image": "169.jpg"
+  },
+  {
+    "step": 12,
+    "index": 6,
+    "nearest_selected_angle_at_addition": 12.354581116821894,
+    "max_remaining_nearest_angle": 10.018489019111524,
+    "image": "105.jpg"
+  },
+  {
+    "step": 13,
+    "index": 174,
+    "nearest_selected_angle_at_addition": 10.018489019111524,
+    "max_remaining_nearest_angle": 9.94986213790218,
+    "image": "81.jpg"
+  },
+  {
+    "step": 14,
+    "index": 135,
+    "nearest_selected_angle_at_addition": 9.94986213790218,
+    "max_remaining_nearest_angle": 8.66024379726665,
+    "image": "41.jpg"
+  },
+  {
+    "step": 15,
+    "index": 126,
+    "nearest_selected_angle_at_addition": 8.66024379726665,
+    "max_remaining_nearest_angle": 8.219281439548471,
+    "image": "32.jpg"
+  },
+  {
+    "step": 16,
+    "index": 172,
+    "nearest_selected_angle_at_addition": 8.219281439548471,
+    "max_remaining_nearest_angle": 8.101245166001801,
+    "image": "8.jpg"
+  },
+  {
+    "step": 17,
+    "index": 17,
+    "nearest_selected_angle_at_addition": 8.101245166001801,
+    "max_remaining_nearest_angle": 7.959738505458748,
+    "image": "117.jpg"
+  },
+  {
+    "step": 18,
+    "index": 186,
+    "nearest_selected_angle_at_addition": 7.959738505458748,
+    "max_remaining_nearest_angle": 7.923042881609305,
+    "image": "94.jpg"
+  },
+  {
+    "step": 19,
+    "index": 1,
+    "nearest_selected_angle_at_addition": 7.923042881609305,
+    "max_remaining_nearest_angle": 7.386419728270041,
+    "image": "100.jpg"
+  },
+  {
+    "step": 20,
+    "index": 187,
+    "nearest_selected_angle_at_addition": 7.386419728270041,
+    "max_remaining_nearest_angle": 7.222242544399618,
+    "image": "95.jpg"
+  },
+  {
+    "step": 21,
+    "index": 181,
+    "nearest_selected_angle_at_addition": 7.222242544399618,
+    "max_remaining_nearest_angle": 7.060552860799577,
+    "image": "89.jpg"
+  },
+  {
+    "step": 22,
+    "index": 156,
+    "nearest_selected_angle_at_addition": 7.060552860799577,
+    "max_remaining_nearest_angle": 7.001332793255691,
+    "image": "63.jpg"
+  },
+  {
+    "step": 23,
+    "index": 23,
+    "nearest_selected_angle_at_addition": 7.001332793255691,
+    "max_remaining_nearest_angle": 6.9425351722910165,
+    "image": "123.jpg"
+  },
+  {
+    "step": 24,
+    "index": 106,
+    "nearest_selected_angle_at_addition": 6.9425351722910165,
+    "max_remaining_nearest_angle": 6.93524327392961,
+    "image": "209.jpg"
+  },
+  {
+    "step": 25,
+    "index": 169,
+    "nearest_selected_angle_at_addition": 6.93524327392961,
+    "max_remaining_nearest_angle": 6.901918490135535,
+    "image": "77.jpg"
+  },
+  {
+    "step": 26,
+    "index": 75,
+    "nearest_selected_angle_at_addition": 6.901918490135535,
+    "max_remaining_nearest_angle": 6.762326688307519,
+    "image": "177.jpg"
+  },
+  {
+    "step": 27,
+    "index": 152,
+    "nearest_selected_angle_at_addition": 6.762326688307519,
+    "max_remaining_nearest_angle": 6.532348818605831,
+    "image": "59.jpg"
+  },
+  {
+    "step": 28,
+    "index": 189,
+    "nearest_selected_angle_at_addition": 6.532348818605831,
+    "max_remaining_nearest_angle": 6.423074566546994,
+    "image": "98.jpg"
+  },
+  {
+    "step": 29,
+    "index": 28,
+    "nearest_selected_angle_at_addition": 6.423074566546994,
+    "max_remaining_nearest_angle": 6.329404027843074,
+    "image": "129.jpg"
+  },
+  {
+    "step": 30,
+    "index": 3,
+    "nearest_selected_angle_at_addition": 6.329404027843074,
+    "max_remaining_nearest_angle": 5.6124809391941355,
+    "image": "102.jpg"
+  },
+  {
+    "step": 31,
+    "index": 167,
+    "nearest_selected_angle_at_addition": 5.6124809391941355,
+    "max_remaining_nearest_angle": 5.6098491087008755,
+    "image": "74.jpg"
+  },
+  {
+    "step": 32,
+    "index": 147,
+    "nearest_selected_angle_at_addition": 5.6098491087008755,
+    "max_remaining_nearest_angle": 5.477738193192693,
+    "image": "54.jpg"
+  },
+  {
+    "step": 33,
+    "index": 171,
+    "nearest_selected_angle_at_addition": 5.477738193192693,
+    "max_remaining_nearest_angle": 5.472490769083579,
+    "image": "79.jpg"
+  },
+  {
+    "step": 34,
+    "index": 138,
+    "nearest_selected_angle_at_addition": 5.472490769083579,
+    "max_remaining_nearest_angle": 5.345187087070964,
+    "image": "44.jpg"
+  },
+  {
+    "step": 35,
+    "index": 184,
+    "nearest_selected_angle_at_addition": 5.345187087070964,
+    "max_remaining_nearest_angle": 5.192469753149994,
+    "image": "92.jpg"
+  },
+  {
+    "step": 36,
+    "index": 173,
+    "nearest_selected_angle_at_addition": 5.192469753149994,
+    "max_remaining_nearest_angle": 5.069227094127346,
+    "image": "80.jpg"
+  },
+  {
+    "step": 37,
+    "index": 185,
+    "nearest_selected_angle_at_addition": 5.069227094127346,
+    "max_remaining_nearest_angle": 5.069093742950414,
+    "image": "93.jpg"
+  },
+  {
+    "step": 38,
+    "index": 110,
+    "nearest_selected_angle_at_addition": 5.069093742950414,
+    "max_remaining_nearest_angle": 4.998638191356393,
+    "image": "212.jpg"
+  },
+  {
+    "step": 39,
+    "index": 0,
+    "nearest_selected_angle_at_addition": 4.998638191356393,
+    "max_remaining_nearest_angle": 4.917640319640792,
+    "image": "10.jpg"
+  },
+  {
+    "step": 40,
+    "index": 122,
+    "nearest_selected_angle_at_addition": 4.917640319640792,
+    "max_remaining_nearest_angle": 4.845223110692891,
+    "image": "28.jpg"
+  },
+  {
+    "step": 41,
+    "index": 148,
+    "nearest_selected_angle_at_addition": 4.845223110692891,
+    "max_remaining_nearest_angle": 4.672332757536583,
+    "image": "55.jpg"
+  },
+  {
+    "step": 42,
+    "index": 170,
+    "nearest_selected_angle_at_addition": 4.672332757536583,
+    "max_remaining_nearest_angle": 4.581462942455536,
+    "image": "78.jpg"
+  },
+  {
+    "step": 43,
+    "index": 123,
+    "nearest_selected_angle_at_addition": 4.581462942455536,
+    "max_remaining_nearest_angle": 4.409527206090903,
+    "image": "29.jpg"
+  },
+  {
+    "step": 44,
+    "index": 105,
+    "nearest_selected_angle_at_addition": 4.409527206090903,
+    "max_remaining_nearest_angle": 4.393206555104953,
+    "image": "208.jpg"
+  },
+  {
+    "step": 45,
+    "index": 71,
+    "nearest_selected_angle_at_addition": 4.393206555104953,
+    "max_remaining_nearest_angle": 4.202742348692853,
+    "image": "173.jpg"
+  },
+  {
+    "step": 46,
+    "index": 51,
+    "nearest_selected_angle_at_addition": 4.202742348692853,
+    "max_remaining_nearest_angle": 4.198550053243056,
+    "image": "152.jpg"
+  },
+  {
+    "step": 47,
+    "index": 188,
+    "nearest_selected_angle_at_addition": 4.198550053243056,
+    "max_remaining_nearest_angle": 4.110831047094285,
+    "image": "96.jpg"
+  },
+  {
+    "step": 48,
+    "index": 134,
+    "nearest_selected_angle_at_addition": 4.110831047094285,
+    "max_remaining_nearest_angle": 4.049393340350786,
+    "image": "40.jpg"
+  },
+  {
+    "step": 49,
+    "index": 111,
+    "nearest_selected_angle_at_addition": 4.049393340350786,
+    "max_remaining_nearest_angle": 3.9909692841627495,
+    "image": "213.jpg"
+  },
+  {
+    "step": 50,
+    "index": 19,
+    "nearest_selected_angle_at_addition": 3.9909692841627495,
+    "max_remaining_nearest_angle": 3.968629137254039,
+    "image": "119.jpg"
+  },
+  {
+    "step": 51,
+    "index": 73,
+    "nearest_selected_angle_at_addition": 3.968629137254039,
+    "max_remaining_nearest_angle": 3.8207113222411366,
+    "image": "175.jpg"
+  },
+  {
+    "step": 52,
+    "index": 89,
+    "nearest_selected_angle_at_addition": 3.8207113222411366,
+    "max_remaining_nearest_angle": 3.807448229177123,
+    "image": "191.jpg"
+  },
+  {
+    "step": 53,
+    "index": 20,
+    "nearest_selected_angle_at_addition": 3.807448229177123,
+    "max_remaining_nearest_angle": 3.7211832264418714,
+    "image": "12.jpg"
+  },
+  {
+    "step": 54,
+    "index": 107,
+    "nearest_selected_angle_at_addition": 3.7211832264418714,
+    "max_remaining_nearest_angle": 3.6133560894350825,
+    "image": "21.jpg"
+  },
+  {
+    "step": 55,
+    "index": 117,
+    "nearest_selected_angle_at_addition": 3.6133560894350825,
+    "max_remaining_nearest_angle": 3.539272065983773,
+    "image": "22.jpg"
+  },
+  {
+    "step": 56,
+    "index": 145,
+    "nearest_selected_angle_at_addition": 3.539272065983773,
+    "max_remaining_nearest_angle": 3.518378827532497,
+    "image": "51.jpg"
+  },
+  {
+    "step": 57,
+    "index": 177,
+    "nearest_selected_angle_at_addition": 3.518378827532497,
+    "max_remaining_nearest_angle": 3.499288387730431,
+    "image": "85.jpg"
+  },
+  {
+    "step": 58,
+    "index": 125,
+    "nearest_selected_angle_at_addition": 3.499288387730431,
+    "max_remaining_nearest_angle": 3.4883852148975403,
+    "image": "30.jpg"
+  },
+  {
+    "step": 59,
+    "index": 150,
+    "nearest_selected_angle_at_addition": 3.4883852148975403,
+    "max_remaining_nearest_angle": 3.4041684011708484,
+    "image": "57.jpg"
+  },
+  {
+    "step": 60,
+    "index": 118,
+    "nearest_selected_angle_at_addition": 3.4041684011708484,
+    "max_remaining_nearest_angle": 3.393672945951278,
+    "image": "23.jpg"
+  },
+  {
+    "step": 61,
+    "index": 8,
+    "nearest_selected_angle_at_addition": 3.393672945951278,
+    "max_remaining_nearest_angle": 3.3509012003650245,
+    "image": "108.jpg"
+  },
+  {
+    "step": 62,
+    "index": 85,
+    "nearest_selected_angle_at_addition": 3.3509012003650245,
+    "max_remaining_nearest_angle": 3.336035818551907,
+    "image": "188.jpg"
+  },
+  {
+    "step": 63,
+    "index": 104,
+    "nearest_selected_angle_at_addition": 3.336035818551907,
+    "max_remaining_nearest_angle": 3.2610196348130756,
+    "image": "206.jpg"
+  },
+  {
+    "step": 64,
+    "index": 24,
+    "nearest_selected_angle_at_addition": 3.2610196348130756,
+    "max_remaining_nearest_angle": 3.244134110706383,
+    "image": "124.jpg"
+  },
+  {
+    "step": 65,
+    "index": 153,
+    "nearest_selected_angle_at_addition": 3.244134110706383,
+    "max_remaining_nearest_angle": 3.157515456208797,
+    "image": "6.jpg"
+  },
+  {
+    "step": 66,
+    "index": 47,
+    "nearest_selected_angle_at_addition": 3.157515456208797,
+    "max_remaining_nearest_angle": 3.152903229949158,
+    "image": "148.jpg"
+  },
+  {
+    "step": 67,
+    "index": 22,
+    "nearest_selected_angle_at_addition": 3.152903229949158,
+    "max_remaining_nearest_angle": 3.086578826529843,
+    "image": "122.jpg"
+  },
+  {
+    "step": 68,
+    "index": 162,
+    "nearest_selected_angle_at_addition": 3.086578826529843,
+    "max_remaining_nearest_angle": 3.0039127165992134,
+    "image": "7.jpg"
+  },
+  {
+    "step": 69,
+    "index": 56,
+    "nearest_selected_angle_at_addition": 3.0039127165992134,
+    "max_remaining_nearest_angle": 2.9301223677191284,
+    "image": "158.jpg"
+  },
+  {
+    "step": 70,
+    "index": 66,
+    "nearest_selected_angle_at_addition": 2.9301223677191284,
+    "max_remaining_nearest_angle": 2.9115750270165512,
+    "image": "168.jpg"
+  },
+  {
+    "step": 71,
+    "index": 140,
+    "nearest_selected_angle_at_addition": 2.9115750270165512,
+    "max_remaining_nearest_angle": 2.870453393318883,
+    "image": "47.jpg"
+  },
+  {
+    "step": 72,
+    "index": 83,
+    "nearest_selected_angle_at_addition": 2.870453393318883,
+    "max_remaining_nearest_angle": 2.857899332275102,
+    "image": "185.jpg"
+  },
+  {
+    "step": 73,
+    "index": 79,
+    "nearest_selected_angle_at_addition": 2.857899332275102,
+    "max_remaining_nearest_angle": 2.8327219625789013,
+    "image": "181.jpg"
+  },
+  {
+    "step": 74,
+    "index": 144,
+    "nearest_selected_angle_at_addition": 2.8327219625789013,
+    "max_remaining_nearest_angle": 2.8193380235780157,
+    "image": "50.jpg"
+  },
+  {
+    "step": 75,
+    "index": 78,
+    "nearest_selected_angle_at_addition": 2.8193380235780157,
+    "max_remaining_nearest_angle": 2.6588317643174344,
+    "image": "180.jpg"
+  },
+  {
+    "step": 76,
+    "index": 58,
+    "nearest_selected_angle_at_addition": 2.6588317643174344,
+    "max_remaining_nearest_angle": 2.6142111293593855,
+    "image": "16.jpg"
+  },
+  {
+    "step": 77,
+    "index": 178,
+    "nearest_selected_angle_at_addition": 2.6142111293593855,
+    "max_remaining_nearest_angle": 2.5776792185905504,
+    "image": "86.jpg"
+  },
+  {
+    "step": 78,
+    "index": 30,
+    "nearest_selected_angle_at_addition": 2.5776792185905504,
+    "max_remaining_nearest_angle": 2.548550006474321,
+    "image": "130.jpg"
+  },
+  {
+    "step": 79,
+    "index": 139,
+    "nearest_selected_angle_at_addition": 2.548550006474321,
+    "max_remaining_nearest_angle": 2.521842440257653,
+    "image": "45.jpg"
+  },
+  {
+    "step": 80,
+    "index": 82,
+    "nearest_selected_angle_at_addition": 2.521842440257653,
+    "max_remaining_nearest_angle": 2.490704690470958,
+    "image": "184.jpg"
+  },
+  {
+    "step": 81,
+    "index": 163,
+    "nearest_selected_angle_at_addition": 2.490704690470958,
+    "max_remaining_nearest_angle": 2.42306384183269,
+    "image": "70.jpg"
+  },
+  {
+    "step": 82,
+    "index": 113,
+    "nearest_selected_angle_at_addition": 2.42306384183269,
+    "max_remaining_nearest_angle": 2.402739016633483,
+    "image": "216.jpg"
+  },
+  {
+    "step": 83,
+    "index": 12,
+    "nearest_selected_angle_at_addition": 2.402739016633483,
+    "max_remaining_nearest_angle": 2.3852059256538625,
+    "image": "111.jpg"
+  },
+  {
+    "step": 84,
+    "index": 7,
+    "nearest_selected_angle_at_addition": 2.3852059256538625,
+    "max_remaining_nearest_angle": 2.2978706392422694,
+    "image": "107.jpg"
+  },
+  {
+    "step": 85,
+    "index": 16,
+    "nearest_selected_angle_at_addition": 2.2978706392422694,
+    "max_remaining_nearest_angle": 2.187349983273593,
+    "image": "116.jpg"
+  },
+  {
+    "step": 86,
+    "index": 121,
+    "nearest_selected_angle_at_addition": 2.187349983273593,
+    "max_remaining_nearest_angle": 2.1599883825935624,
+    "image": "27.jpg"
+  },
+  {
+    "step": 87,
+    "index": 95,
+    "nearest_selected_angle_at_addition": 2.1599883825935624,
+    "max_remaining_nearest_angle": 2.1282046925452245,
+    "image": "198.jpg"
+  },
+  {
+    "step": 88,
+    "index": 133,
+    "nearest_selected_angle_at_addition": 2.1282046925452245,
+    "max_remaining_nearest_angle": 2.109525753060248,
+    "image": "4.jpg"
+  },
+  {
+    "step": 89,
+    "index": 100,
+    "nearest_selected_angle_at_addition": 2.109525753060248,
+    "max_remaining_nearest_angle": 2.105847422082739,
+    "image": "202.jpg"
+  },
+  {
+    "step": 90,
+    "index": 52,
+    "nearest_selected_angle_at_addition": 2.105847422082739,
+    "max_remaining_nearest_angle": 2.087800167354309,
+    "image": "153.jpg"
+  },
+  {
+    "step": 91,
+    "index": 183,
+    "nearest_selected_angle_at_addition": 2.087800167354309,
+    "max_remaining_nearest_angle": 2.0734437127824563,
+    "image": "91.jpg"
+  },
+  {
+    "step": 92,
+    "index": 9,
+    "nearest_selected_angle_at_addition": 2.0734437127824563,
+    "max_remaining_nearest_angle": 2.04379369161179,
+    "image": "109.jpg"
+  },
+  {
+    "step": 93,
+    "index": 130,
+    "nearest_selected_angle_at_addition": 2.04379369161179,
+    "max_remaining_nearest_angle": 2.0311369974444666,
+    "image": "36.jpg"
+  },
+  {
+    "step": 94,
+    "index": 77,
+    "nearest_selected_angle_at_addition": 2.0311369974444666,
+    "max_remaining_nearest_angle": 2.0216419531395413,
+    "image": "18.jpg"
+  },
+  {
+    "step": 95,
+    "index": 142,
+    "nearest_selected_angle_at_addition": 2.0216419531395413,
+    "max_remaining_nearest_angle": 2.0092680577047255,
+    "image": "49.jpg"
+  },
+  {
+    "step": 96,
+    "index": 39,
+    "nearest_selected_angle_at_addition": 2.0092680577047255,
+    "max_remaining_nearest_angle": 1.959354754372328,
+    "image": "14.jpg"
+  }
+]

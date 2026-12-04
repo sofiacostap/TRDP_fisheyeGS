@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "manifest_count": 12,
+  "tests": 28,
+  "candidates": 191,
+  "points": 86337,
+  "eligible_points": 79417,
+  "historical_fps10_and_coverage10_sequences_reproduced": false,
+  "pca_exact_partner_script_used_and_repeated": true
+}

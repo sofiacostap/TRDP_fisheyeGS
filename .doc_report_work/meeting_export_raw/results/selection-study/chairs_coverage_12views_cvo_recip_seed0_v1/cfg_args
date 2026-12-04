@@ -1,0 +1,1 @@
+Namespace(sh_degree=3, source_path='/net/travail/sacosta/trdp-fisheyeGS/data/selected/chairs', model_path='/net/travail/sacosta/trdp-fisheyeGS/results/selection-study/chairs_coverage_12views_cvo_recip_seed0_v1', images='images', resolution=-1, white_background=False, data_device='cuda', eval=True)
